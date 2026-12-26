@@ -1,0 +1,15 @@
+langgraph
+langchain
+langchain-openai
+langchain-community
+langchain-text-splitters
+
+openai
+pypdf
+faiss-cpu
+
+python-dotenv
+pydantic
+pydantic-settings
+
+pytest

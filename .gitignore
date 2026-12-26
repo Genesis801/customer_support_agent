@@ -1,0 +1,16 @@
+.env
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+# Local databases
+database/*.db
+
+# Generated vector indexes
+data/vector_store/
+
+# Private source documents
+data/raw/*.pdf
+
+# Processed data
+data/processed/
